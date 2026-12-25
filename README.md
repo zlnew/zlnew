@@ -2,7 +2,7 @@
 
 Head of my own Agent Engineering Team. Mostly supervising my AI agents and making sure they don't hallucinate.
 
-I build tech stuff for a living and tinker to improve my engineering workflows on the side. Somewhere along the way, writing code turned into designing systems that write the code for me—which is great until something breaks at 2 AM and nobody remembers who actually wrote it.
+I build tech stuff for a living and tinker to improve my engineering workflows on the side. Somewhere along the way, writing code turned into designing systems that write the code for me, which is great until something breaks at 2 AM and nobody remembers who actually wrote it.
 
 **What I'm usually up to**
 - Building reliable systems for work
