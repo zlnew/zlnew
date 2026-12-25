@@ -1,16 +1,7 @@
-# Hello! Welcome to my GitHub Profile 👋
+### I'm Maulana
 
-## About Me
-I am a passionate Full Stack Engineer with expertise in Vue.js, Laravel, and Typescript. I love creating efficient and user-friendly web applications. My goal is to contribute to projects that make a positive impact on people's lives and provide exceptional user experiences.
+Head of my own Agent Engineering Team. Mostly writing specs, reviewing PRs I didn't type, and convincing my AI agents not to hallucinate in production.
 
-## Skills and Technologies
-- **Frontend Development**: Vue.js, React.js, TypeScript, Tailwind CSS
-- **Backend Development**: Go, Laravel, CodeIgniter
-- **Database**: MySQL, PostgreSQL
-- **Version Control**: Git
-- **Tools and Utilities**: Neovim, Insomnia, Docker
+I build tech stuff for a living and tinker to improve my engineering workflows on the side.
 
-## Get in Touch
-I'm always open to collaborating on exciting projects or discussing new opportunities. Feel free to reach out to me via email at [aprizqymaulana@gmail.com](mailto:aprizqymaulana@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/aprizqy/).
-
-Looking forward to connecting with you! 😄
+[me.aprizqyhub.my.id](https://me.aprizqyhub.my.id) · [LinkedIn](https://www.linkedin.com/in/aprizqy/) · [Email](mailto:aprizqymaulana@gmail.com)
